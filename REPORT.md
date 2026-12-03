@@ -24,7 +24,7 @@ Dùng số ảnh trong `selections/roundN.txt` làm mẫu số. Lấy số box t
 | Vòng | Số ảnh đã duyệt / số ảnh được chọn | Số box giữ / chỉnh / đổi lớp / thêm / xóa | ID ảnh bất định tiêu biểu và vì sao model phân vân |
 |---|---:|---|---|
 | round1 | 15 / 15 | 35 / 24 / 0 / 12 / 9 | … |
-| round2 | … | … | … |
+| round2 | 15 / 15 | 30 / 7 / 1 / 7 / 4 | … |
 
 Nếu đã hoàn thành vòng 3, thêm một dòng vào bảng.
 
