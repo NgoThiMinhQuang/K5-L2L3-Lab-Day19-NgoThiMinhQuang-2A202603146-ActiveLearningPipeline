@@ -4,7 +4,7 @@ Giữ các đề mục và điền nội dung vào từng chỗ trống. Nếu c
 
 ## 1. Dữ liệu
 
-- **Weight khởi tạo** …
+- **Weight khởi tạo**: `yolo26n.pt` (đã dùng cho baseline và round0; giữ cùng weight cho các vòng tiếp theo).
 - **Số ảnh test và số box theo từng lớp** (`car`, `truck`, `pedestrian`): 30 ảnh đã duyệt; 78 box car, 6 box truck, 12 box pedestrian (96 box tổng cộng).
 - **Cách tôi chọn 20 ảnh vòng 0 và lý do**: Dùng `al.py init --seed 42`, giữ nguyên danh sách công cụ gợi ý. Công cụ chọn luân phiên từ các đoạn ghi và bảo đảm các ảnh trong cùng đoạn cách nhau ít nhất 3 giây, nhằm phân bố ảnh giữa các đoạn và giảm ảnh gần nhau theo thời gian. Đã duyệt đủ 20 ảnh, gồm 34 box car, 4 box truck và 5 box pedestrian.
 - **Quy ước tôi tự thêm khi gán nhãn** (kèm ID ảnh nếu có) …
@@ -23,7 +23,7 @@ Dùng số ảnh trong `selections/roundN.txt` làm mẫu số. Lấy số box t
 
 | Vòng | Số ảnh đã duyệt / số ảnh được chọn | Số box giữ / chỉnh / đổi lớp / thêm / xóa | ID ảnh bất định tiêu biểu và vì sao model phân vân |
 |---|---:|---|---|
-| round1 | … | … | … |
+| round1 | 15 / 15 | 35 / 24 / 0 / 12 / 9 | … |
 | round2 | … | … | … |
 
 Nếu đã hoàn thành vòng 3, thêm một dòng vào bảng.
